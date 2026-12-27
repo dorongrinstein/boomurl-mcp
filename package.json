@@ -1,0 +1,48 @@
+{
+  "name": "boomurl-mcp",
+  "version": "0.1.3",
+  "mcpName": "com.boomurl/boomurl",
+  "description": "MCP server for boomurl: let Claude, Cursor and other AI agents publish a static website, HTML page, Markdown or PDF to a public HTTPS URL.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "boomurl",
+    "static-site",
+    "static-hosting",
+    "publish",
+    "website",
+    "ai-agent",
+    "claude",
+    "llm",
+    "html-hosting",
+    "deploy",
+    "cursor",
+    "claude-code"
+  ],
+  "homepage": "https://boomurl.com/docs/agents",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dorongrinstein/boomurl-mcp.git"
+  },
+  "bugs": "https://boomurl.com/report",
+  "license": "MIT",
+  "author": "boomurl (https://boomurl.com)",
+  "type": "module",
+  "bin": {
+    "boomurl-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
